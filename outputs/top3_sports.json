@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-28 13:46:11 WAT",
-  "date": "2026-11-28",
+  "updated_at": "2026-11-29 13:47:25 WAT",
+  "date": "2026-11-29",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "Paderborn vs Schalke 04",
-    "kickoff": "2026-11-28",
+    "match": "Lyngby Boldklub vs Viborg FF",
+    "kickoff": "2026-11-29",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,

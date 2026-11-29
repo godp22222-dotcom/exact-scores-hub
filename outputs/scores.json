@@ -1,5 +1,5 @@
 {
-  "updated_at_Nigeria": "2026-11-28 01:46 PM WAT",
+  "updated_at_Nigeria": "2026-11-29 01:47 PM WAT",
   "count": 9,
   "status": {
     "API-Football": "OK (0)",
@@ -10,64 +10,64 @@
   "picks": [
     {
       "source": "Sportmonks",
-      "match": "Paderborn vs Schalke 04",
-      "kickoff_Nigeria": "2026-11-28 03:30 PM WAT",
+      "match": "Lyngby Boldklub vs Viborg FF",
+      "kickoff_Nigeria": "2026-11-29 02:00 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "Sportmonks",
-      "match": "FC K\u00f6ln vs Elversberg",
-      "kickoff_Nigeria": "2026-11-28 03:30 PM WAT",
+      "match": "Randers FC vs Horsens",
+      "kickoff_Nigeria": "2026-11-29 02:00 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "Sportmonks",
-      "match": "Hamburger SV vs FC Bayern M\u00fcnchen",
-      "kickoff_Nigeria": "2026-11-28 03:30 PM WAT",
+      "match": "Sunderland vs Tottenham Hotspur",
+      "kickoff_Nigeria": "2026-11-29 03:05 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "Football-Data",
-      "match": "Real Betis Balompi\u00e9 vs Rayo Vallecano de Madrid",
-      "kickoff_Nigeria": "2026-11-28 02:00 PM WAT",
+      "match": "Valencia CF vs CA Osasuna",
+      "kickoff_Nigeria": "2026-11-29 02:00 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "Football-Data",
-      "match": "Frosinone Calcio vs Parma Calcio 1913",
-      "kickoff_Nigeria": "2026-11-28 03:00 PM WAT",
+      "match": "Fortuna Sittard vs SC Heerenveen",
+      "kickoff_Nigeria": "2026-11-29 02:30 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "Football-Data",
-      "match": "Hamburger SV vs FC Bayern M\u00fcnchen",
-      "kickoff_Nigeria": "2026-11-28 03:30 PM WAT",
+      "match": "Feyenoord Rotterdam vs AFC Ajax",
+      "kickoff_Nigeria": "2026-11-29 02:30 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "GOAL-API",
       "match": "Belgium U21 vs Germany U21",
-      "kickoff_Nigeria": "2027-06-23 04:00 PM WAT",
-      "halfTimeExactScore": "unavailable",
-      "fullTimeExactScore": "unavailable"
-    },
-    {
-      "source": "GOAL-API",
-      "match": "Croatia U21 vs Czech Republic U21",
-      "kickoff_Nigeria": "2027-06-23 04:00 PM WAT",
+      "kickoff_Nigeria": "2027-06-23 08:00 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "GOAL-API",
       "match": "Netherlands U21 vs Norway U21",
-      "kickoff_Nigeria": "2027-06-23 04:00 PM WAT",
+      "kickoff_Nigeria": "2027-06-23 08:00 PM WAT",
+      "halfTimeExactScore": "unavailable",
+      "fullTimeExactScore": "unavailable"
+    },
+    {
+      "source": "GOAL-API",
+      "match": "Croatia U21 vs Czech Republic U21",
+      "kickoff_Nigeria": "2027-06-23 05:00 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     }
