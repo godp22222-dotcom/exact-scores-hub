@@ -1,52 +1,31 @@
 {
-  "updated_at_Nigeria": "2026-11-29 01:47 PM WAT",
-  "count": 9,
+  "updated_at_Nigeria": "2026-11-30 01:57 PM WAT",
+  "count": 6,
   "status": {
     "API-Football": "OK (0)",
-    "Sportmonks": "OK (3)",
+    "Sportmonks": "OK (0)",
     "Football-Data": "OK (3)",
     "GOAL-API": "OK (3)"
   },
   "picks": [
     {
-      "source": "Sportmonks",
-      "match": "Lyngby Boldklub vs Viborg FF",
-      "kickoff_Nigeria": "2026-11-29 02:00 PM WAT",
-      "halfTimeExactScore": "unavailable",
-      "fullTimeExactScore": "unavailable"
-    },
-    {
-      "source": "Sportmonks",
-      "match": "Randers FC vs Horsens",
-      "kickoff_Nigeria": "2026-11-29 02:00 PM WAT",
-      "halfTimeExactScore": "unavailable",
-      "fullTimeExactScore": "unavailable"
-    },
-    {
-      "source": "Sportmonks",
-      "match": "Sunderland vs Tottenham Hotspur",
-      "kickoff_Nigeria": "2026-11-29 03:05 PM WAT",
+      "source": "Football-Data",
+      "match": "US Lecce vs Atalanta BC",
+      "kickoff_Nigeria": "2026-11-30 06:30 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "Football-Data",
-      "match": "Valencia CF vs CA Osasuna",
-      "kickoff_Nigeria": "2026-11-29 02:00 PM WAT",
+      "match": "Cagliari Calcio vs AC Milan",
+      "kickoff_Nigeria": "2026-11-30 08:45 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "Football-Data",
-      "match": "Fortuna Sittard vs SC Heerenveen",
-      "kickoff_Nigeria": "2026-11-29 02:30 PM WAT",
-      "halfTimeExactScore": "unavailable",
-      "fullTimeExactScore": "unavailable"
-    },
-    {
-      "source": "Football-Data",
-      "match": "Feyenoord Rotterdam vs AFC Ajax",
-      "kickoff_Nigeria": "2026-11-29 02:30 PM WAT",
+      "match": "RCD Espanyol de Barcelona vs Getafe CF",
+      "kickoff_Nigeria": "2026-11-30 09:00 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
