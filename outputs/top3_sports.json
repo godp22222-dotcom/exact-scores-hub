@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-02 14:49:02 WAT",
-  "date": "2026-12-02",
+  "updated_at": "2026-12-03 14:52:46 WAT",
+  "date": "2026-12-03",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "Real Sociedad de F\u00fatbol vs Real Madrid CF",
-    "kickoff": "2026-12-02",
+    "match": "Tottenham Hotspur FC vs Fulham FC",
+    "kickoff": "2026-12-03",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,
