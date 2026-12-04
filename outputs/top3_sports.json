@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-03 14:52:46 WAT",
-  "date": "2026-12-03",
+  "updated_at": "2026-12-04 14:04:21 WAT",
+  "date": "2026-12-04",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "Tottenham Hotspur FC vs Fulham FC",
-    "kickoff": "2026-12-03",
+    "match": "Telstar 1963 vs FC Groningen",
+    "kickoff": "2026-12-04",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,
