@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04 14:04:21 WAT",
-  "date": "2026-12-04",
+  "updated_at": "2026-12-05 13:48:47 WAT",
+  "date": "2026-12-05",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "Telstar 1963 vs FC Groningen",
-    "kickoff": "2026-12-04",
+    "match": "Real Racing Club de Santander vs RC Deportivo La Coru\u00f1a",
+    "kickoff": "2026-12-05",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,
