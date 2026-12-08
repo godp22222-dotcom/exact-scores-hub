@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-07 13:57:00 WAT",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-08 14:02:02 WAT",
+  "date": "2026-12-08",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "Venezia FC vs US Sassuolo Calcio",
-    "kickoff": "2026-12-07",
+    "match": "Villarreal CF vs Sabah FK",
+    "kickoff": "2026-12-08",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,
