@@ -1,5 +1,5 @@
 {
-  "updated_at_Nigeria": "2026-12-08 02:01 PM WAT",
+  "updated_at_Nigeria": "2026-12-09 02:17 PM WAT",
   "count": 6,
   "status": {
     "API-Football": "OK (0)",
@@ -10,22 +10,22 @@
   "picks": [
     {
       "source": "Football-Data",
-      "match": "Villarreal CF vs Sabah FK",
-      "kickoff_Nigeria": "2026-12-08 06:45 PM WAT",
+      "match": "\u0160K Slovan Bratislava vs FK Shakhtar Donetsk",
+      "kickoff_Nigeria": "2026-12-09 06:45 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "Football-Data",
-      "match": "Viking FK vs Feyenoord Rotterdam",
-      "kickoff_Nigeria": "2026-12-08 06:45 PM WAT",
+      "match": "Real Betis Balompi\u00e9 vs Como 1907",
+      "kickoff_Nigeria": "2026-12-09 06:45 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "Football-Data",
-      "match": "Queens Park Rangers FC vs Wolverhampton Wanderers FC",
-      "kickoff_Nigeria": "2026-12-08 08:45 PM WAT",
+      "match": "Rayo Vallecano de Madrid vs Athletic Club",
+      "kickoff_Nigeria": "2026-12-09 08:00 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },

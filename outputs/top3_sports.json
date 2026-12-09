@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08 14:02:02 WAT",
-  "date": "2026-12-08",
+  "updated_at": "2026-12-09 14:17:23 WAT",
+  "date": "2026-12-09",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "Villarreal CF vs Sabah FK",
-    "kickoff": "2026-12-08",
+    "match": "\u0160K Slovan Bratislava vs FK Shakhtar Donetsk",
+    "kickoff": "2026-12-09",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,
