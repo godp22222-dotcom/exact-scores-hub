@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-10 14:28:05 WAT",
-  "date": "2026-12-10",
+  "updated_at": "2026-12-11 14:14:13 WAT",
+  "date": "2026-12-11",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "APIA Leichhardt vs Sydney FC U23",
-    "kickoff": "2026-12-10",
+    "match": "Hamburger SV vs FC Schalke 04",
+    "kickoff": "2026-12-11",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,

@@ -1,13 +1,34 @@
 {
-  "updated_at_Nigeria": "2026-12-10 02:27 PM WAT",
-  "count": 3,
+  "updated_at_Nigeria": "2026-12-11 02:14 PM WAT",
+  "count": 6,
   "status": {
     "API-Football": "OK (0)",
     "Sportmonks": "OK (0)",
-    "Football-Data": "OK (0)",
+    "Football-Data": "OK (3)",
     "GOAL-API": "OK (3)"
   },
   "picks": [
+    {
+      "source": "Football-Data",
+      "match": "Hamburger SV vs FC Schalke 04",
+      "kickoff_Nigeria": "2026-12-11 08:30 PM WAT",
+      "halfTimeExactScore": "unavailable",
+      "fullTimeExactScore": "unavailable"
+    },
+    {
+      "source": "Football-Data",
+      "match": "Udinese Calcio vs Frosinone Calcio",
+      "kickoff_Nigeria": "2026-12-11 08:45 PM WAT",
+      "halfTimeExactScore": "unavailable",
+      "fullTimeExactScore": "unavailable"
+    },
+    {
+      "source": "Football-Data",
+      "match": "AJ Auxerre vs Toulouse FC",
+      "kickoff_Nigeria": "2026-12-11 08:45 PM WAT",
+      "halfTimeExactScore": "unavailable",
+      "fullTimeExactScore": "unavailable"
+    },
     {
       "source": "GOAL-API",
       "match": "APIA Leichhardt vs Sydney FC U23",
