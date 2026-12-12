@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11 14:14:13 WAT",
-  "date": "2026-12-11",
+  "updated_at": "2026-12-12 13:56:17 WAT",
+  "date": "2026-12-12",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "Hamburger SV vs FC Schalke 04",
-    "kickoff": "2026-12-11",
+    "match": "Levante UD vs Deportivo Alav\u00e9s",
+    "kickoff": "2026-12-12",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,
