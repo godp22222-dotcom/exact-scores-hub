@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12 13:56:17 WAT",
-  "date": "2026-12-12",
+  "updated_at": "2026-12-13 13:57:59 WAT",
+  "date": "2026-12-13",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "Levante UD vs Deportivo Alav\u00e9s",
-    "kickoff": "2026-12-12",
+    "match": "Club Atl\u00e9tico de Madrid vs Valencia CF",
+    "kickoff": "2026-12-13",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,

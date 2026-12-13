@@ -1,5 +1,5 @@
 {
-  "updated_at_Nigeria": "2026-12-12 01:56 PM WAT",
+  "updated_at_Nigeria": "2026-12-13 01:57 PM WAT",
   "count": 6,
   "status": {
     "API-Football": "OK (0)",
@@ -10,22 +10,22 @@
   "picks": [
     {
       "source": "Football-Data",
-      "match": "Levante UD vs Deportivo Alav\u00e9s",
-      "kickoff_Nigeria": "2026-12-12 02:00 PM WAT",
+      "match": "Club Atl\u00e9tico de Madrid vs Valencia CF",
+      "kickoff_Nigeria": "2026-12-13 02:00 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "Football-Data",
-      "match": "Cagliari Calcio vs Venezia FC",
-      "kickoff_Nigeria": "2026-12-12 03:00 PM WAT",
+      "match": "Willem II Tilburg vs ADO Den Haag",
+      "kickoff_Nigeria": "2026-12-13 02:30 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "Football-Data",
-      "match": "VfB Stuttgart vs 1. FC Union Berlin",
-      "kickoff_Nigeria": "2026-12-12 03:30 PM WAT",
+      "match": "FC Groningen vs Feyenoord Rotterdam",
+      "kickoff_Nigeria": "2026-12-13 02:30 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
