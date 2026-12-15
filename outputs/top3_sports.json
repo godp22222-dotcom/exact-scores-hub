@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-14 14:37:29 WAT",
-  "date": "2026-12-14",
+  "updated_at": "2026-12-15 14:19:03 WAT",
+  "date": "2026-12-15",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "Atalanta BC vs Genoa CFC",
-    "kickoff": "2026-12-14",
+    "match": "APIA Leichhardt vs Sydney FC U23",
+    "kickoff": "2026-12-15",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,
