@@ -1,5 +1,5 @@
 {
-  "updated_at_Nigeria": "2026-12-15 02:18 PM WAT",
+  "updated_at_Nigeria": "2026-12-16 01:38 PM WAT",
   "count": 3,
   "status": {
     "API-Football": "OK (0)",
@@ -10,22 +10,22 @@
   "picks": [
     {
       "source": "GOAL-API",
-      "match": "APIA Leichhardt vs Sydney FC U23",
-      "kickoff_Nigeria": "2027-08-29 06:00 AM WAT",
+      "match": "Australia W vs Uzbekistan W",
+      "kickoff_Nigeria": "2027-10-12 11:00 AM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "GOAL-API",
-      "match": "Marconi Stallions vs SD Raiders",
-      "kickoff_Nigeria": "2027-08-29 06:00 AM WAT",
+      "match": "China W vs North Korea W",
+      "kickoff_Nigeria": "2027-10-12 11:00 AM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "GOAL-API",
-      "match": "NWS Spirit vs Rockdale Ilinden",
-      "kickoff_Nigeria": "2027-08-29 06:00 AM WAT",
+      "match": "Chinese Taipei W vs Japan W",
+      "kickoff_Nigeria": "2027-10-12 11:00 AM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     }
