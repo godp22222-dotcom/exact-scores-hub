@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17 13:33:50 WAT",
-  "date": "2026-12-17",
+  "updated_at": "2026-12-18 13:35:23 WAT",
+  "date": "2026-12-18",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "Australia W vs Uzbekistan W",
-    "kickoff": "2026-12-17",
+    "match": "Frosinone Calcio vs SS Lazio",
+    "kickoff": "2026-12-18",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,
