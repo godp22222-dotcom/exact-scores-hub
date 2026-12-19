@@ -1,5 +1,5 @@
 {
-  "updated_at_Nigeria": "2026-12-18 01:35 PM WAT",
+  "updated_at_Nigeria": "2026-12-19 01:29 PM WAT",
   "count": 6,
   "status": {
     "API-Football": "OK (0)",
@@ -10,22 +10,22 @@
   "picks": [
     {
       "source": "Football-Data",
-      "match": "Frosinone Calcio vs SS Lazio",
-      "kickoff_Nigeria": "2026-12-18 06:30 PM WAT",
+      "match": "Swansea City AFC vs Preston North End FC",
+      "kickoff_Nigeria": "2026-12-19 01:30 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "Football-Data",
-      "match": "Telstar 1963 vs Willem II Tilburg",
-      "kickoff_Nigeria": "2026-12-18 08:00 PM WAT",
+      "match": "Bristol City FC vs Cardiff City FC",
+      "kickoff_Nigeria": "2026-12-19 01:30 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
     {
       "source": "Football-Data",
-      "match": "FC Bayern M\u00fcnchen vs SV Werder Bremen",
-      "kickoff_Nigeria": "2026-12-18 08:30 PM WAT",
+      "match": "Brentford FC vs Newcastle United FC",
+      "kickoff_Nigeria": "2026-12-19 01:30 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },
