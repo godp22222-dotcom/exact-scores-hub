@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 17:42:45 WAT",
-  "date": "2026-12-20",
+  "updated_at": "2026-12-21 21:42:41 WAT",
+  "date": "2026-12-21",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "Genoa CFC vs Udinese Calcio",
-    "kickoff": "2026-12-20",
+    "match": "FC Famalic\u00e3o vs FC Porto",
+    "kickoff": "2026-12-21",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,
