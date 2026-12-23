@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22 19:39:32 WAT",
-  "date": "2026-12-22",
+  "updated_at": "2026-12-23 19:34:50 WAT",
+  "date": "2026-12-23",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "Sporting Clube de Braga vs Acad\u00e9mico de Viseu FC",
-    "kickoff": "2026-12-22",
+    "match": "Palestine vs Kuwait",
+    "kickoff": "2026-12-23",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,
