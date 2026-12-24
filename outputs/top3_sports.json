@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23 19:34:50 WAT",
-  "date": "2026-12-23",
+  "updated_at": "2026-12-24 19:12:57 WAT",
+  "date": "2026-12-24",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
     "match": "Palestine vs Kuwait",
-    "kickoff": "2026-12-23",
+    "kickoff": "2026-12-24",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,
