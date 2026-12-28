@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27 18:43:49 WAT",
-  "date": "2026-12-27",
+  "updated_at": "2026-12-28 22:54:55 WAT",
+  "date": "2026-12-28",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "Crystal Palace FC vs Arsenal FC",
-    "kickoff": "2026-12-27",
+    "match": "Palestine vs Kuwait",
+    "kickoff": "2026-12-28",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,
