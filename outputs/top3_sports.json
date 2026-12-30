@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29 20:32:23 WAT",
-  "date": "2026-12-29",
+  "updated_at": "2026-12-31 00:11:23 WAT",
+  "date": "2026-12-31",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "West Bromwich Albion FC vs Preston North End FC",
-    "kickoff": "2026-12-29",
+    "match": "Palestine vs Kuwait",
+    "kickoff": "2026-12-31",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,
