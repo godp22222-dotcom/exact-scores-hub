@@ -1,13 +1,20 @@
 {
-  "updated_at_Nigeria": "2026-12-31 08:25 PM WAT",
-  "count": 3,
+  "updated_at_Nigeria": "2027-01-01 08:22 PM WAT",
+  "count": 4,
   "status": {
     "API-Football": "OK (0)",
     "Sportmonks": "OK (0)",
-    "Football-Data": "OK (0)",
+    "Football-Data": "OK (1)",
     "GOAL-API": "OK (3)"
   },
   "picks": [
+    {
+      "source": "Football-Data",
+      "match": "Leeds United FC vs Everton FC",
+      "kickoff_Nigeria": "2027-01-01 09:00 PM WAT",
+      "halfTimeExactScore": "unavailable",
+      "fullTimeExactScore": "unavailable"
+    },
     {
       "source": "GOAL-API",
       "match": "Palestine vs Kuwait",

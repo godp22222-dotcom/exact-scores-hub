@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31 20:25:25 WAT",
-  "date": "2026-12-31",
+  "updated_at": "2027-01-01 20:22:10 WAT",
+  "date": "2027-01-01",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "Palestine vs Kuwait",
-    "kickoff": "2026-12-31",
+    "match": "Leeds United FC vs Everton FC",
+    "kickoff": "2027-01-01",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,
