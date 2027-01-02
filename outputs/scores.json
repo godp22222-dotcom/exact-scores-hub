@@ -1,17 +1,31 @@
 {
-  "updated_at_Nigeria": "2027-01-01 08:22 PM WAT",
-  "count": 4,
+  "updated_at_Nigeria": "2027-01-02 06:50 PM WAT",
+  "count": 6,
   "status": {
     "API-Football": "OK (0)",
     "Sportmonks": "OK (0)",
-    "Football-Data": "OK (1)",
+    "Football-Data": "OK (3)",
     "GOAL-API": "OK (3)"
   },
   "picks": [
     {
       "source": "Football-Data",
-      "match": "Leeds United FC vs Everton FC",
-      "kickoff_Nigeria": "2027-01-01 09:00 PM WAT",
+      "match": "AC Monza vs AC Milan",
+      "kickoff_Nigeria": "2027-01-02 08:45 PM WAT",
+      "halfTimeExactScore": "unavailable",
+      "fullTimeExactScore": "unavailable"
+    },
+    {
+      "source": "Football-Data",
+      "match": "RCD Espanyol de Barcelona vs FC Barcelona",
+      "kickoff_Nigeria": "2027-01-02 09:00 PM WAT",
+      "halfTimeExactScore": "unavailable",
+      "fullTimeExactScore": "unavailable"
+    },
+    {
+      "source": "Football-Data",
+      "match": "FC Lorient vs AJ Auxerre",
+      "kickoff_Nigeria": "2027-01-02 09:00 PM WAT",
       "halfTimeExactScore": "unavailable",
       "fullTimeExactScore": "unavailable"
     },

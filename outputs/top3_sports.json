@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-01 20:22:10 WAT",
-  "date": "2027-01-01",
+  "updated_at": "2027-01-02 18:50:21 WAT",
+  "date": "2027-01-02",
   "premium_exact_score_pick": {
     "source": "Hub-Engine (scores.json)",
     "league": "Football",
-    "match": "Leeds United FC vs Everton FC",
-    "kickoff": "2027-01-01",
+    "match": "AC Monza vs AC Milan",
+    "kickoff": "2027-01-02",
     "premium_exact_score": "1:0",
     "confidence_score": 67.2,
     "win_probability_pct": 54,
